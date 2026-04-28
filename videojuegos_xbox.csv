@@ -1,0 +1,201 @@
+ID,Nombre,Genero
+A001,Halo: Combat Evolved,Shooter
+A002,Forza Horizon 5,Carreras
+A003,Gears of War,Shooter
+A004,Fable,RPG
+A005,Ori and the Blind Forest,Plataforma
+A006,Sea of Thieves,Aventura
+A007,Forza Motorsport 7,Carreras
+A008,Halo Infinite,Shooter
+A009,Psychonauts 2,Aventura
+A010,Minecraft,Aventura
+A011,Doom Eternal,Shooter
+A012,The Elder Scrolls V: Skyrim,RPG
+A013,Assassin's Creed Valhalla,Aventura
+A014,Call of Duty: Modern Warfare,Shooter
+A015,FIFA 22,Deportes
+A016,Resident Evil Village,Survival Horror
+A017,Cyberpunk 2077,RPG
+A018,Starfield,RPG
+A019,Forza Horizon 4,Carreras
+A020,Gears 5,Shooter
+A021,Ori and the Will of the Wisps,Plataforma
+A022,The Witcher 3: Wild Hunt,RPG
+A023,Red Dead Redemption 2,Aventura
+A024,Destiny 2,Shooter
+A025,Far Cry 6,Aventura
+A026,Madden NFL 22,Deportes
+A027,NBA 2K22,Deportes
+A028,Tomb Raider,Aventura
+A029,Control,Accion
+A030,The Outer Worlds,RPG
+A031,State of Decay 2,Survival
+A032,Cuphead,Plataforma
+A033,Dead by Daylight,Survival Horror
+A034,It Takes Two,Aventura
+A035,Back 4 Blood,Shooter
+A036,Age of Empires IV,Estrategia
+A037,Microsoft Flight Simulator,Simulacion
+A038,No Man's Sky,Aventura
+A039,Stardew Valley,Simulacion
+A040,Among Us,Multijugador
+A041,Overwatch,Shooter
+A042,Rocket League,Deportes
+A043,The Sims 4,Simulacion
+A044,Grand Theft Auto V,Aventura
+A045,Watch Dogs: Legion,Aventura
+A046,Marvel's Avengers,Accion
+A047,The Medium,Survival Horror
+A048,Outriders,Shooter
+A049,Biomutant,Accion
+A050,Chivalry 2,Accion
+A051,Scarlet Nexus,Accion
+A052,Nier: Automata,RPG
+A053,Monster Hunter: World,RPG
+A054,Persona 5 Royal,RPG
+A055,Yakuza: Like a Dragon,RPG
+A056,Final Fantasy XV,RPG
+A057,Dragon Quest XI,RPG
+A058,Octopath Traveler,RPG
+A059,Disco Elysium,RPG
+A060,Divinity: Original Sin 2,RPG
+A061,The Legend of Zelda: Breath of the Wild,Aventura
+A062,Super Mario Odyssey,Plataforma
+A063,Metroid Dread,Accion
+A064,Animal Crossing: New Horizons,Simulacion
+A065,Splatoon 2,Shooter
+A066,Fire Emblem: Three Houses,Estrategia
+A067,Xenoblade Chronicles 2,RPG
+A068,Bayonetta 2,Accion
+A069,Donkey Kong Country: Tropical Freeze,Plataforma
+A070,Mario Kart 8 Deluxe,Carreras
+A071,Super Smash Bros. Ultimate,Lucha
+A072,The Legend of Zelda: Link's Awakening,Aventura
+A073,Luigi's Mansion 3,Aventura
+A074,Pokémon Sword,RPG
+A075,Pokémon Shield,RPG
+A076,Paper Mario: The Origami King,RPG
+A077,Hyrule Warriors: Age of Calamity,Accion
+A078,Monster Hunter Rise,RPG
+A079,Shin Megami Tensei V,RPG
+A080,Bravely Default II,RPG
+A081,Triangle Strategy,Estrategia
+A082,Octopath Traveler II,RPG
+A083,Fire Emblem Engage,Estrategia
+A084,Xenoblade Chronicles 3,RPG
+A085,The Legend of Zelda: Tears of the Kingdom,Aventura
+A086,Super Mario 3D World + Bowser's Fury,Plataforma
+A087,New Pokémon Snap,Simulacion
+A088,Mario Party Superstars,Multijugador
+A089,Kirby and the Forgotten Land,Plataforma
+A090,Metroid Prime Remastered,Accion
+A091,Pikmin 4,Estrategia
+A092,Advance Wars 1+2: Re-Boot Camp,Estrategia
+A093,Star Wars Jedi: Survivor,Aventura
+A094,Hogwarts Legacy,RPG
+A095,Dead Space,Survival Horror
+A096,Atomic Heart,Accion
+A097,Hi-Fi Rush,Accion
+A098,Wo Long: Fallen Dynasty,Accion
+A099,Resident Evil 4 Remake,Survival Horror
+A100,Street Fighter 6,Lucha
+A101,Mortal Kombat 1,Lucha
+A102,Tekken 8,Lucha
+A103,Diablo IV,RPG
+A104,Baldur's Gate 3,RPG
+A105,Starfield,RPG
+A106,Forza Motorsport,Carreras
+A107,Alan Wake 2,Survival Horror
+A108,Assassin's Creed Mirage,Aventura
+A109,Avatar: Frontiers of Pandora,Aventura
+A110,Call of Duty: Modern Warfare III,Shooter
+A111,Cyberpunk 2077: Phantom Liberty,RPG
+A112,Final Fantasy XVI,RPG
+A113,Marvel's Spider-Man 2,Accion
+A114,Star Wars Outlaws,Aventura
+A115,Suicide Squad: Kill the Justice League,Accion
+A116,The Crew Motorfest,Carreras
+A117,Test Drive Unlimited Solar Crown,Carreras
+A118,Need for Speed Unbound,Carreras
+A119,Forza Horizon 5 Hot Wheels,Carreras
+A120,The Legend of Zelda: Echoes of Wisdom,Aventura
+A121,Metroid Prime 4,Accion
+A122,Pikmin 5,Estrategia
+A123,Fire Emblem: Genealogy of the Holy War Remake,Estrategia
+A124,Xenoblade Chronicles X Remastered,RPG
+A125,Super Mario RPG Remake,RPG
+A126,Paper Mario: The Thousand-Year Door Remake,RPG
+A127,Donkey Kong Country Returns Remake,Plataforma
+A128,Kirby's Return to Dream Land Deluxe,Plataforma
+A129,Advance Wars 3: Dual Strike Remake,Estrategia
+A130,Golden Sun Remake,RPG
+A131,F-Zero GX Remake,Carreras
+A132,Star Fox Zero Remake,Accion
+A133,Kid Icarus: Uprising Remake,Accion
+A134,Punch-Out!! Remake,Lucha
+A135,Super Mario Strikers: Battle League Football,Deportes
+A136,Mario Golf: Super Rush,Deportes
+A137,Mario Tennis Aces,Deportes
+A138,Wii Sports Club,Deportes
+A139,Ring Fit Adventure,Deportes
+A140,Just Dance 2024,Deportes
+A141,Zumba Fitness: World Party,Deportes
+A142,EA Sports FC 24,Deportes
+A143,Madden NFL 24,Deportes
+A144,NBA 2K24,Deportes
+A145,NHL 24,Deportes
+A146,FIFA 24,Deportes
+A147,MLB The Show 24,Deportes
+A148,WWE 2K24,Lucha
+A149,AEW: Fight Forever,Lucha
+A150,Street Fighter 6,Lucha
+A151,Mortal Kombat 1,Lucha
+A152,Tekken 8,Lucha
+A153,Super Smash Bros. Ultimate,Lucha
+A154,Dragon Ball FighterZ,Lucha
+A155,Guilty Gear Strive,Lucha
+A156,BlazBlue: Cross Tag Battle,Lucha
+A157,Skullgirls 2nd Encore,Lucha
+A158,Injustice 2,Lucha
+A159,Marvel vs. Capcom: Infinite,Lucha
+A160,King of Fighters XV,Lucha
+A161,Samurai Shodown,Lucha
+A162,Granblue Fantasy Versus,Lucha
+A163,Under Night In-Birth Exe:Late[cl-r],Lucha
+A164,Melty Blood: Type Lumina,Lucha
+A165,DNF Duel,Lucha
+A166,Dragon Ball Z: Kakarot,Accion
+A167,Naruto Shippuden: Ultimate Ninja Storm 4,Accion
+A168,One Piece: Pirate Warriors 4,Accion
+A169,My Hero One's Justice 2,Accion
+A170,Sword Art Online: Alicization Lycoris,RPG
+A171,Tales of Arise,RPG
+A172,Scarlet Nexus,RPG
+A173,NieR Replicant ver.1.22474487139...,RPG
+A174,Final Fantasy VII Remake Intergrade,RPG
+A175,Persona 5 Strikers,RPG
+A176,Ys IX: Monstrum Nox,RPG
+A177,The Legend of Heroes: Trails of Cold Steel IV,RPG
+A178,Atelier Ryza 2: Lost Legends & the Secret Fairy,RPG
+A179,Blue Reflection: Second Light,RPG
+A180,Shin Megami Tensei III: Nocturne HD Remaster,RPG
+A181,Shin Megami Tensei V,RPG
+A182,Persona 4 Golden,RPG
+A183,Persona 3 Portable,RPG
+A184,Persona 5 Royal,RPG
+A185,Fire Emblem: Three Houses,Estrategia
+A186,Fire Emblem Engage,Estrategia
+A187,Fire Emblem: Genealogy of the Holy War Remake,Estrategia
+A188,Advance Wars 1+2: Re-Boot Camp,Estrategia
+A189,Advance Wars 3: Dual Strike Remake,Estrategia
+A190,Golden Sun Remake,RPG
+A191,Xenoblade Chronicles 3,RPG
+A192,Xenoblade Chronicles X Remastered,RPG
+A193,Xenoblade Chronicles 2,RPG
+A194,Xenoblade Chronicles: Definitive Edition,RPG
+A195,Triangle Strategy,Estrategia
+A196,Octopath Traveler II,RPG
+A197,Bravely Default II,RPG
+A198,The Legend of Zelda: Tears of the Kingdom,Aventura
+A199,The Legend of Zelda: Breath of the Wild,Aventura
+A200,The Legend of Zelda: Skyward Sword HD,Aventura
